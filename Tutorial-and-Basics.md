@@ -7,14 +7,16 @@ Let's get straight into changing the in-game Main Menu.
 1. It's recommend that you make a back-up of your widgetui folder. If you forget you will have to ask Steam to verify your files.
 1. There, find the file `dialogingamemenu.json` and open it in your favourite text editor (like [Visual Studio Code](https://code.visualstudio.com))
 1. Find the line where it says  `"Text": "IDS_MAINMENU_TITLE",` (at the time of writing this is located at line 66 by default)
-1. Change it to ```"Text": "Siege Engineer's Menu",``` then save it.  
+1. Change it to ```"Text": "Siege Engineer's Menu",```.  
  _Note: Outside of this tutorial it is not recommended to replace strings because the text will not be localized to other languages of the game._
-1. Make sure you make no typos, as this might result in the game crashing, the Main Menu never appearing or error messages interrupting or freezing the game.
+1. Make sure you make no typos, as this might result in the game crashing, the Main Menu never appearing or error messages interrupting or freezing the game. Now save the file.
 1. Start the game and load a Standard Game, if you haven't done so already.
 1. Open the Main Menu (Hit Escape or F10 on your keyboard or click the Papyrus Scroll button at the top right by default)
 1. The title where it normally says Main Menu (or equivalent to your language) will now state it's a "Siege Engineeer's Menu"   
   _If it doesn't work as expected please check that you don't have any other UI Mods enabled in the game, if so disable them then restart the game._
 1. Congratulations! You just finished your first Widget UI mod. If you made your changes while the game was running you might have noticed that any change you make is instantly reflected in the game. While this super convenient, take note that when saving changes with illegal values or something easily missed such as skipping a colon or quotation mark, it could crash your game, so be careful before hitting that save button.
+
+In the next section we explain how the WidgetUI works, what is in each file and how to the files work together. You can also dive into the next tutorial. _Tutorial WIP -aP_
 
 # Anatomy of a WidgetUI Json file
 The Widget UI follows the same standards as any JSON file. If our are unfamiliar with JSON I recommend that you either "Google" it or play with the WidgetUI system and figure out how it works as you go.
