@@ -4,10 +4,11 @@ Making modifications to the in-game UI for AoE2:DE is surprisingly simple, albei
 
 Let's get straight into changing the in-game Main Menu.
 1. Go to you widgetui folder, typically located at `C:\Program Files (x86)\Steam\steamapps\common\AoE2DE\widgetui`
-1. There, find the file `screenmainmenu.json` and open it in your favourite text editor (like [Visual Studio Code](https://code.visualstudio.com))
+1. (Make a backup of the entired folder)
+1. There, find the file `dialogingamemenu.json` and open it in your favourite text editor (like [Visual Studio Code](https://code.visualstudio.com))
 1. Find the line where it says (at the time of writing this is located at line 66 by default) ```"Text": "IDS_MAINMENU_TITLE",```
 1. And change it to ```"Text": "Siege Engineer's Menu",``` then save it.
-1. Make sure you make no typos, as this might result in the game crashing, the Main Menu never appearing or eError messages interrupting or freezing the game.
+1. Make sure you make no typos, as this might result in the game crashing, the Main Menu never appearing or error messages interrupting or freezing the game.
 1. Start the game and load a Standard Game, if you haven't done so already.
 1. Open the Main Menu (Escape, F10 or the Scroll button at the top right by default)
 1. The title where it normally says Main Menu (or equivalent to your language) will now state it's a "Siege Engineeer's Menu" If it doesn't please check that you don't have any other UI Mods enabled in the game.
