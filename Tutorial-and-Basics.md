@@ -12,7 +12,7 @@ Let's get straight into changing the in-game Main Menu.
 1. Start the game and load a Standard Game, if you haven't done so already.
 1. Open the Main Menu (Escape, F10 or the Scroll button at the top right by default)
 1. The title where it normally says Main Menu (or equivalent to your language) will now state it's a "Siege Engineeer's Menu" If it doesn't please check that you don't have any other UI Mods enabled in the game.
-1. Congratulations! You have finished your first Widget UI mod. If you made your changes while the game was running you might have noticed that any change you make is instantly reflected in the game. While this super convenient, there are some downsides when saving changes that could crash your game.
+1. Congratulations! You just finished your first Widget UI mod. If you made your changes while the game was running you might have noticed that any change you make is instantly reflected in the game. While this super convenient, take note that when saving changes with illegal values or something easily missed such as skipping a colon or quotation mark, it could crash your game, so be careful before hitting that save button.
 
 ## Coordinate System
 AoE2:DE is marketed as a 4K remake of the original, for the UI this means that all coordinates are as if they are placed on a 3840 by 2160 canvas. The (0,0) point being at the top left corner, and the (3840, 2160) point at the bottom right.
